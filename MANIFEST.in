@@ -1,0 +1,10 @@
+include CHANGELOG.md
+include LICENSE
+include MIGRATION.md
+include README.md
+include SECURITY.md
+include THREAT_MODEL.md
+include .readthedocs.yaml
+recursive-include docs *.py *.rst
+recursive-include examples *.py
+recursive-include tests *.py

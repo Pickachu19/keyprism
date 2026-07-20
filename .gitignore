@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+.venv/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+docs/_build/
+
+# Secret or cryptographic material
+*.key
+*.pem
+*.dcv
+*.kpr
+*.log
+*.enc
+crypto_log.txt
+secret.key
+rsa_private.pem
+rsa_public.pem
+
+# Local tooling
+.idea/
+.vscode/
